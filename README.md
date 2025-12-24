@@ -1,0 +1,1 @@
+# boostifai-panacea-ai-seo-platform
